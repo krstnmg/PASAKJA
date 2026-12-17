@@ -23,14 +23,20 @@ logs/
 /.plugins/
 /.opencode-skills/
 /.opencode/
-/docs/ride-flow-after/full/
 scripts/uat/test-snapshot.json
 /deploy/
 
-# Respondent data stays off this public repository: photos of respondents, their encoded answers,
-# and reports that contain them (the final report's Appendix D photos, the IT experts' profiles in Week 11).
-/docs/implementation/
-/docs/evaluation/responses/
-/docs/evaluation/PASAKJA-Week11-Software-Evaluation-Report.docx
-/docs/final/*.docx
-/docs/final/*.pdf
+# Only the code and the technical docs are in this repository. Reports, survey forms, test
+# evidence, screenshots and design exports stay on the developers' computers. Respondent data
+# (photos, encoded answers, reports that contain them) must never be committed.
+/docs/*
+!/docs/*.md
+!/docs/evaluation/
+/docs/evaluation/*
+!/docs/evaluation/performance-test-log.txt
+!/docs/evaluation/performance-results.json
+/scripts/survey/
+
+# Notes for AI coding assistants (kept locally, not part of the system)
+/AGENTS.md
+/CLAUDE.md
